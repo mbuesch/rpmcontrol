@@ -3310,7 +3310,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220 µF 16 V"
+		(property "Value" "220 µF 25 V"
 			(at 170.18 62.6109 0)
 			(show_name no)
 			(do_not_autoplace no)
