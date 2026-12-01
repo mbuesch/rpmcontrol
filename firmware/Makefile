@@ -60,7 +60,9 @@ $(HEXPOST) & $(DASMPOST): $(ELF)
 
 $(ELF):
 	AVR_CPU_FREQUENCY_HZ=$(AVR_CPU_FREQUENCY_HZ) \
-	cargo build --release --no-default-features $(if $(MONITORING),--features monitoring,) $(if $(DEBUG),--features debug,)
+	cargo build --release --no-default-features \
+		$(if $(filter 1,$(MONITORING)),--features monitoring,) \
+		$(if $(filter 1,$(DEBUG)),--features debug,)
 
 .PHONY: $(ELF) # Always run cargo
 
