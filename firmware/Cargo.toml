@@ -16,9 +16,9 @@ avr-device = { version = "0.8", features = [ "attiny861a", "rt", "critical-secti
 #avr-device = { path = "../../avr-device", features = [ "attiny861a", "rt", "critical-section" ] }
 #avr-device = { git = "https://github.com/Rahix/avr-device.git", rev = "...", features = [ "attiny861a", "rt", "critical-section" ] }
 
-avr-q = "1"
-#avr-q = { path = "../../avr-q" }
-#avr-q = { git = "https://github.com/mbuesch/avr-q.git", branch = "main" }
+avr-q = { version = "2", features = [ "curveipo" ] }
+#avr-q = { path = "../../avr-q/avr-q", features = [ "curveipo" ] }
+#avr-q = { git = "https://github.com/mbuesch/avr-q.git", branch = "main", features = [ "curveipo" ] }
 
 avr-atomic = "1"
 #avr-atomic = { path = "../../avr-atomic" }

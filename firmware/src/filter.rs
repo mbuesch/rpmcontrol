@@ -38,7 +38,7 @@ impl Filter {
         buf += input.into();
         self.buf.set(m, buf);
 
-        let out = (buf / div).into();
+        let out = (buf / div).to_q7p8();
         self.out.set(m, out);
 
         out
