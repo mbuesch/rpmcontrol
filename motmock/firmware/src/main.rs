@@ -6,6 +6,7 @@
 #![no_main]
 #![feature(abi_avr_interrupt)]
 #![feature(asm_experimental_arch)]
+#![allow(unused_features)]
 
 use crate::filter::Filter;
 use avr_device::atmega8::{PORTB, PORTC, PORTD, Peripherals, TC1, TC2};

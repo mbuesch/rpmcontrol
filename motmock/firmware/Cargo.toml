@@ -12,7 +12,7 @@ test = false
 bench = false
 
 [dependencies]
-avr-device = { version = "0.8", features = [ "atmega8", "rt" ] }
+avr-device = { version = "0.9", features = [ "atmega8", "rt" ] }
 
 [profile.dev]
 panic = "abort"
